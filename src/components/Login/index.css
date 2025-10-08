@@ -1,0 +1,82 @@
+/* Container for entire login page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f1f5f9; /* light gray background */
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Website logo image */
+.website-logo {
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+/* Form container styling */
+.form-container {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+/* Label styling */
+.input-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #475569; /* dark slate */
+  font-size: 14px;
+}
+
+/* Input fields styling */
+.username-input-field,
+.password-input-field {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1.5px solid #cbd5e1; /* light blue-gray border */
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.username-input-field:focus,
+.password-input-field:focus {
+  border-color: #4f46e5; /* blue focus border */
+}
+
+/* Login button styling */
+.login-button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #4f46e5; /* blue background */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #3730a3; /* darker blue on hover */
+}
+
+/* Error message styling */
+.error-message {
+  color: #ff0b37; /* bright red */
+  font-size: 14px;
+  margin-top: -12px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
